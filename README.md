@@ -83,3 +83,61 @@ Matrix Chain Multiplication uses Dynamic Programming and a matrix to find the op
 Conclusion
 
 The Matrix Chain Multiplication problem demonstrates how Dynamic Programming can optimize matrix multiplication. By checking different possible parenthesizations and storing their minimum costs, we can find the most efficient multiplication order with O(n³) time complexity.
+
+
+PRACTICAL 7:
+
+Summary :
+
+The Making Change Problem was implemented using the Dynamic Programming technique. The main objective of the program is to find the minimum number of coins required to make a given amount. The program uses a dp array to store the minimum coins needed for each amount from 0 to the given amount. By using previously calculated values, repeated calculations are avoided and the solution becomes more efficient.
+
+Time Complexity: O(n × amount)
+Space Complexity: O(amount)
+
+Conclusion :
+
+The Dynamic Programming approach provides an efficient solution to the Making Change Problem. It follows the concept of optimal substructure and overlapping subproblems. By storing the solutions of smaller amounts, the program can quickly calculate the solution for the required amount. This method is more efficient than checking all possible combinations. Therefore, Dynamic Programming is a useful technique for solving optimization problems such as the minimum coin change problem.
+
+PRACTICAL 8:
+
+Summary :
+In this practical, a graph was implemented using an adjacency list in C++. Two important graph traversal techniques, DFS (Depth First Search) and BFS (Breadth First Search), were implemented. DFS explores a vertex as deeply as possible before backtracking, while BFS explores vertices level by level using a queue.
+
+Conclusion
+The practical demonstrates how graphs can be represented and traversed efficiently using DFS and BFS. DFS is useful for exploring paths and connected components, while BFS is useful for level-order traversal and finding the shortest path in an unweighted graph. Both algorithms have a time complexity of O(V + E) when an adjacency-list representation is used.
+
+PRACTICAL 9:
+
+Summary :
+
+Prim’s Algorithm is a greedy algorithm used to find the Minimum Spanning Tree (MST) of a connected weighted graph. It starts from one vertex and repeatedly selects the minimum-weight edge that connects a vertex in the MST to a vertex outside the MST. This process continues until all vertices are included.
+
+PRACTICAL 10:
+
+Summary :
+Kruskal’s algorithm is a greedy algorithm used to find the Minimum Spanning Tree (MST) of a weighted, undirected graph. It sorts the edges in ascending order of their weights and selects the smallest edges without forming a cycle until
+V
+−
+1
+V−1 edges are selected.
+
+Conclusion
+Thus, Kruskal’s algorithm was successfully implemented in C++. It finds the Minimum Spanning Tree with the minimum total edge weight. This practical helped us understand the greedy approach and how to avoid cycles while selecting edges in a graph.
+
+PRACTICAL 11 :
+
+Summary :
+The Floyd-Warshall algorithm is an important graph algorithm used to find the shortest distances between every pair of vertices in a weighted graph. It is based on the concept of dynamic programming. The algorithm checks all possible intermediate vertices and updates the distance matrix whenever a shorter path is found. It can handle positive and negative edge weights, but it does not work correctly when the graph contains a negative-weight cycle. The algorithm is simple to implement and is useful in network routing, transportation systems, and pathfinding applications. Its time complexity is \(O(n^3)\), and its space complexity is \(O(n^2)\).
+
+Conclusion
+Thus, the Floyd-Warshall algorithm was successfully implemented using C++. The program calculates the shortest distances between all pairs of vertices by repeatedly comparing the existing distance with the distance through an intermediate vertex. The final distance matrix provides the minimum distance between each pair of vertices. This practical helped in understanding the dynamic programming approach and its application to graph problems.
+
+PRACTICAL 12 :
+
+Summary :
+The Travelling Salesman Problem (TSP) is a well-known optimization problem in which a salesman must visit every city exactly once and return to the starting city with minimum total travelling cost. This program uses the backtracking technique to explore possible routes and find the minimum cost. The cost matrix represents the travelling cost between cities, and a visited array keeps track of the cities already visited.
+
+Conclusion
+Thus, the Travelling Salesman Problem was successfully implemented in C++. The program explores possible tours, calculates their total costs, and identifies the minimum travelling cost. This practical helps in understanding backtracking and optimization techniques. The approach is useful in route planning, transportation, and logistics. Its worst-case time complexity is approximately \(O(n!)\), making it suitable mainly for a small number of cities.
+
+
